@@ -1,1 +1,1 @@
-Welcome to the Study_Linux wiki!
+「新しいLinuxの教科書」でLinuxを勉強するwiki
